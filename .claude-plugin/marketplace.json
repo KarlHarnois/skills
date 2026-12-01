@@ -33,7 +33,7 @@
     {
       "name": "roadmaps",
       "source": "./plugins/roadmaps",
-      "description": "Run a roadmap as its engineering manager through Ringleader worker sessions"
+      "description": "Run a roadmap as its engineering manager through Ringleader worker sessions, and present its decisions to the owner"
     }
   ]
 }
