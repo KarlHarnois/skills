@@ -10,7 +10,6 @@ named `karl-skills`. The skills are grouped by area into plugins under
 | `clean-code` | `writing-clean-code` | none | none |
 | `instructions` | `writing-model-instructions`, `writing-human-instructions` | none | none |
 | `prs` | the four PR skills listed below | `reviewer` | none |
-| `features` | `building-features` | the three agents listed below | `prs`, `clean-code`, `instructions` |
 | `wikis` | `building-discovery-wikis` | `surface-crawler` | none |
 | `roadmaps` | `running-roadmaps`, `presenting-decisions` | none | `prs`, `instructions` |
 
@@ -20,12 +19,6 @@ The `prs` plugin ships these skills:
 - `describing-prs`
 - `reviewing-prs`
 - `refining-prs`
-
-The `features` plugin ships these agents:
-
-- `implementer`
-- `refactorer`
-- `architect`
 
 Claude Code installs a plugin's dependencies with the plugin. It prefixes
 every skill and agent with its plugin name. The `reviewing-prs` skill runs as

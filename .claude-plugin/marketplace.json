@@ -21,11 +21,6 @@
       "description": "Create, describe, review and refine GitHub pull requests, plus the reviewer agent"
     },
     {
-      "name": "features",
-      "source": "./plugins/features",
-      "description": "Spec a feature, then run the implementer, refactorer, architect and reviewer pipeline"
-    },
-    {
       "name": "wikis",
       "source": "./plugins/wikis",
       "description": "Crawl every available surface into a discovery wiki, plus the surface-crawler agent"
